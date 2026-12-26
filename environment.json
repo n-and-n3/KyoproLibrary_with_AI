@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-11-15",
+  "platform": "linux-x86_64",
+  "tested_distribution": "Ubuntu 24.04 (WSL2)",
+  "source": "https://img.atcoder.jp/file/language-update/2025-10/language-list.html",
+  "cpython": {"version": "3.13.7"},
+  "uv": {
+    "version": "0.13.8",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-unknown-linux-gnu.tar.gz",
+    "sha256": "5acfd9177cfecf0bf87578f059728215ccc884388988f55f7a65041b57387d91"
+  },
+  "pypy": {
+    "version": "7.3.20",
+    "python_version": "3.11.13",
+    "directory": "pypy3.11-v7.3.20-linux64",
+    "url": "https://downloads.python.org/pypy/pypy3.11-v7.3.20-linux64.tar.bz2",
+    "sha256": "1410db3a7ae47603e2b7cbfd7ff6390b891b2e041c9eb4f1599f333677bccb3e"
+  },
+  "codon": {
+    "version": "0.19.3",
+    "url": "https://github.com/exaloop/codon/releases/download/v0.19.3/codon-linux-x86_64.tar.gz",
+    "sha256": "f27abda792c0c9f9a42d529c2e0a1b2113ec6964eec23d6f62acef9ed42c3de6"
+  },
+  "packages": [
+    "ac-library-python @ git+https://github.com/not522/ac-library-python@27fdbb71cd0d566bdeb12746db59c9d908c6b5d5",
+    "acl-cpp-python==0.6.2",
+    "sortedcontainers==2.4.0"
+  ],
+  "vscode_extensions": [
+    "formulahendry.code-runner",
+    "ms-python.python",
+    "ms-python.vscode-pylance"
+  ]
+}

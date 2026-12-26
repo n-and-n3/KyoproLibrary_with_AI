@@ -1,0 +1,17 @@
+{
+  "name": "atcoder-python-switcher",
+  "displayName": "AtCoder Python Switcher",
+  "description": "Select the pinned CPython, PyPy or Codon runtime used by Code Runner.",
+  "version": "1.1.0",
+  "publisher": "local-atcoder",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "extensionKind": ["ui"],
+  "contributes": {
+    "commands": [
+      { "command": "atcoderPython.selectRuntime", "title": "AtCoder: Python実行環境を選択" }
+    ]
+  }
+}

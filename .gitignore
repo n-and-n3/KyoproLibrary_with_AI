@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+build/
+dist/
+*.vsix
+*.exe
+*.out
+*.o
+*.obj
+*.so
+*.pyd
+.DS_Store
